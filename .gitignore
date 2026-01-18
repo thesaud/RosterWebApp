@@ -1,0 +1,62 @@
+# =========================
+# .NET / ASP.NET Core
+# =========================
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.csproj.user
+
+# =========================
+# ASP.NET Core settings
+# =========================
+appsettings.Development.json
+appsettings.Local.json
+
+# =========================
+# SQL Server / LocalDB
+# =========================
+*.mdf
+*.ldf
+
+# =========================
+# Node / Webpack / TypeScript
+# =========================
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+wwwroot/dist/
+dist/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+
+# =========================
+# IDEs
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# OS files
+# =========================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Publish output
+# =========================
+publish/
